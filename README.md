@@ -44,8 +44,13 @@ and running in production on a VPS I provisioned, hardened, and deploy to myself
 
 ---
 
+## Demo
+
+https://github.com/user-attachments/assets/8ddac005-48f8-4131-9a0e-ca221888f453
+
 ## Table of Contents
 
+- [Demo](#demo)
 - [Overview](#overview)
 - [Preview](#preview)
 - [Architecture](#architecture)
